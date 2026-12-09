@@ -16,7 +16,7 @@
 ```python
 class Developer:
     def __init__(self):
-        self.name = "Anh"
+        self.name = "Nguyễn Trung Anh"
         self.username = "Anh1202"
         self.location = "Hanoi, Vietnam 🇻🇳"
         self.current_project = "Hà Nội Master Chef (2D Game)"
