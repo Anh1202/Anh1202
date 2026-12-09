@@ -1,6 +1,6 @@
 <!-- Banner Đầu Trang -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Anh1202&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Game%20Creator%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NguyenTrungAnh&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Game%20Creator%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=20" width="100%" />
 </div>
 
 <!-- Hiệu ứng chữ tự động gõ -->
